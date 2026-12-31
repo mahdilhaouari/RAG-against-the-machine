@@ -19,3 +19,4 @@ dev = [
 
 [tool.mypy]
 exclude = ["^\\.venv/", "^data/", "^subject/"]
+ignore_missing_imports = True
