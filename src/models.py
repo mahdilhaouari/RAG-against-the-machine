@@ -4,7 +4,6 @@ from pydantic import BaseModel, Field
 from typing import List
 import uuid  # Universally Unique Identifier
 
-
 class MinimalSource(BaseModel):
     """Location of a piece of text in a corpus file."""
 
@@ -59,3 +58,13 @@ class StudentSearchResultsAndAnswer(BaseModel):
 
     search_results: List[MinimalAnswer]
     k: int
+
+class Chunk(MinimalSource):
+    """A piece of a corpus file with its text."""
+
+    text: str
+
+class ChunkStore(BaseModel):
+    """All the chunks saved by the index command."""
+
+    chunks: List[Chunk]

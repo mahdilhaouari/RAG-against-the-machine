@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "fire>=0.7.1",
+    "langchain-text-splitters>=1.2.0",
     "pydantic>=2.14.4",
     "tqdm>=4.70.2",
 ]
@@ -19,4 +20,4 @@ dev = [
 
 [tool.mypy]
 exclude = ["^\\.venv/", "^data/", "^subject/"]
-ignore_missing_imports = True
+ignore_missing_imports = true
